@@ -1,0 +1,16 @@
+{
+ "service": "content-provenance",
+ "command": "python3 -m pytest -q",
+ "exit": 0,
+ "result": "============================== 13 passed in 1.37s ==============================",
+ "test_files": 1,
+ "seconds": 2.95,
+ "evidence_class": "MEASURED_LOCAL_NOT_INDEPENDENTLY_REPRODUCIBLE",
+ "limit": "Source is withheld, so this run cannot be reproduced by a third party; it is a recorded local test run, not an audit.",
+ "related_sealed_bundles": [
+  "e232-content-transfer-2026-11-24",
+  "ksr5-witness-provenance-audit-2026-12-01",
+  "prm-provenance-market-2026-11-28",
+  "sib-provenance-vote-2026-11-28"
+ ]
+}
